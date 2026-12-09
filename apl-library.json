@@ -1,20 +1,20 @@
 {
-  "name": "mozsystemmonitor",
-  "package": "mozsystemmonitor",
-  "version": "1.0.0",
-  "title": "مكتبة mozsystemmonitor — مكتبة mozsystemmonitor للغة APL للغة APL",
-  "description": "مكتبة mozsystemmonitor للغة APL. كلمات عربية للغة APL تلف حزمة mozsystemmonitor.",
-  "entry": "mozsystemmonitor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mozsystemmonitor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mozsystemmonitor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mozsystemmonitor"
+ "name": "mozsystemmonitor",
+ "package": "mozsystemmonitor",
+ "version": "1.0.0",
+ "title": "مكتبة mozsystemmonitor للغة APL",
+ "description": "مكتبة mozsystemmonitor للغة APL. كلمات عربية للغة APL تلف حزمة mozsystemmonitor.",
+ "entry": "mozsystemmonitor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mozsystemmonitor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mozsystemmonitor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mozsystemmonitor"
 }
