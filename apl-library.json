@@ -3,7 +3,7 @@
  "package": "mozsystemmonitor",
  "version": "1.0.0",
  "title": "مكتبة mozsystemmonitor للغة APL",
- "description": "مكتبة mozsystemmonitor للغة APL. كلمات عربية للغة APL تلف حزمة mozsystemmonitor.",
+ "description": "مراقبة موارد النظام أثناء الاختبار بأسماء عربية: حدود الذاكرة والاستخدام.",
  "entry": "mozsystemmonitor_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
